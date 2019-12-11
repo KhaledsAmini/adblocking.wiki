@@ -18,3 +18,7 @@ Cette étude est intéressante dans le sens où elle a déjà évalué la questi
 # Organisation
 
 Nous avons créé un groupe facebook afin de communiquer sur le projet.
+
+# Esquisses finales
+
+cf 
