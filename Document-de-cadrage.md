@@ -15,3 +15,6 @@ Les données ont été récoltées de manière expérimentale en consultant les 
 Une étude a déjà été réalisée sur le sujet et a estimé que les bloqueurs de pub pouvaient diminuer la consommation de données jusqu'à 40%. Le lien de l'étude : http://www.sfu.ca/content/dam/sfu/snfchs/pdfs/Adblock.Plus.Study.pdf
 Cette étude est intéressante dans le sens où elle a déjà évalué la question mais elle ne propose pas de visualisation des données.
 
+# Organisation
+
+Nous avons créé un groupe facebook afin de communiquer sur le projet.
