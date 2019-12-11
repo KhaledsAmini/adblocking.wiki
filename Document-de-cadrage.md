@@ -21,4 +21,4 @@ Nous avons créé un groupe facebook afin de communiquer sur le projet.
 
 # Esquisses finales
 
-cf 
+cf https://github.com/KhaledsAmini/adblocking/wiki/Esquisses
