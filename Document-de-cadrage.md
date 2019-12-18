@@ -22,3 +22,9 @@ Nous avons créé un groupe facebook afin de communiquer sur le projet.
 # Esquisses finales
 
 cf https://github.com/KhaledsAmini/adblocking/wiki/Esquisses
+
+# Membres du groupe 
+* Khaled Sakka Amini
+* Abdelhamid Gaddari
+* Gaultier Parain
+* Linh Nguyen
