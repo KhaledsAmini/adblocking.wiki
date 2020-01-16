@@ -8,7 +8,7 @@
 - le 30/11
 Première Rencontre afin de réaliser le document de cadrage
 
--le 10/12
+- le 10/12
 [Document de cadrage ](https://github.com/KhaledsAmini/adblocking/wiki/Document-de-cadrage)
 
 - le 16/12
@@ -23,8 +23,8 @@ Réunion pour voir ce qui a été réalisé, et distribution des taches pour la 
 - le 08/01
 Réunion pour valider ce qui a été réalisé, et afficher les résultats sous forme d'une petite présentation sur une page web.
 
--le 11/01
+- le 11/01
 Réunion pour discuter les remarques sur la présentation, et distribuer les tâches pour les dernières modifications.
 
--le 16/01
+- le 16/01
 Réunion pour finaliser le projet, et valider toutes les modifications.
